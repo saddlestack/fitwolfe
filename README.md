@@ -17,3 +17,5 @@ I wrote all of it by hand, before AI coding tools.
 
 ## What came next
 I came back to the same problem with [RAST](https://rast.health), a coaching app built with a co-founder. It is on the App Store, live in beta.
+
+More about me and my work: [saddlestack.github.io](https://saddlestack.github.io/en/)
